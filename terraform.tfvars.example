@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars and update the values
+# Then add terraform.tfvars to .gitignore so it's not committed
+
+aws_region      = "us-east-1"
+s3_bucket_name  = "my-unique-bucket-name-123"
